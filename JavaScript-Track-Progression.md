@@ -1,0 +1,17 @@
+- [x] Hello World
+- [x] Two Fer
+- [x] Resistor Color
+- [ ] Gigasecond
+- [ ] RNA Transcription
+- [ ] Space Age
+- [ ] Pangram
+- [ ] Matrix
+- [ ] Bob
+- [ ] Pascal's Triangle
+- [ ] Linked List
+- [ ] Grade School
+- [ ] List Ops
+- [ ] Robot Name
+- [ ] Simple Cipher
+- [ ] Wordy
+- [ ] Secret Handshake
