@@ -1,1 +1,14 @@
-F
+### Primary Track Status
+- [x] Hello World
+- [x] Two Fer
+- [x] Error Handling
+- [ ] Raindrops
+- [ ] Hamming
+- [ ] Acronym
+- [ ] Armstrong Numbers
+- [ ] Pangram
+- [ ] Bob
+- [ ] Scrabble Score
+- [ ] Grains
+- [ ] Luhn
+- [ ] Atbash Cipher
